@@ -35,6 +35,12 @@ a {
   100% { background-position: 140% 0; }
 }
 
+@media (max-width: 767px) {
+  :root {
+    --section-y: 64px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.001ms !important;
