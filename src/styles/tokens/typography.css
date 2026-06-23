@@ -1,0 +1,42 @@
+:root {
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-body:    'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono:    'JetBrains Mono', ui-monospace, 'SF Mono', monospace;
+
+  --text-xs:   12px;
+  --text-sm:   14px;
+  --text-base: 16px;
+  --text-md:   18px;
+  --text-lg:   20px;
+  --text-xl:   24px;
+  --text-2xl:  32px;
+  --text-3xl:  42px;
+  --text-4xl:  56px;
+  --text-5xl:  72px;
+  --text-6xl:  96px;
+
+  --fw-regular:  400;
+  --fw-medium:   500;
+  --fw-semibold: 600;
+  --fw-bold:     700;
+
+  --lh-tight:   1.05;
+  --lh-snug:    1.2;
+  --lh-normal:  1.5;
+  --lh-relaxed: 1.65;
+
+  --ls-tight:   -0.03em;
+  --ls-snug:    -0.015em;
+  --ls-normal:  0em;
+  --ls-wide:    0.04em;
+  --ls-caps:    0.12em;
+
+  --type-display:  var(--fw-bold) var(--text-5xl)/var(--lh-tight) var(--font-display);
+  --type-h1:       var(--fw-semibold) var(--text-4xl)/var(--lh-tight) var(--font-display);
+  --type-h2:       var(--fw-semibold) var(--text-3xl)/var(--lh-snug) var(--font-display);
+  --type-h3:       var(--fw-semibold) var(--text-xl)/var(--lh-snug) var(--font-display);
+  --type-body:     var(--fw-regular) var(--text-base)/var(--lh-relaxed) var(--font-body);
+  --type-body-lg:  var(--fw-regular) var(--text-md)/var(--lh-relaxed) var(--font-body);
+  --type-label:    var(--fw-medium) var(--text-sm)/var(--lh-normal) var(--font-body);
+  --type-mono:     var(--fw-regular) var(--text-sm)/var(--lh-normal) var(--font-mono);
+}

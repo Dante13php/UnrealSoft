@@ -1,0 +1,22 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="UnrealSoft mark">
+  <defs>
+    <linearGradient id="us-stroke" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2A14D"/>
+      <stop offset="1" stop-color="#E8732B"/>
+    </linearGradient>
+    <linearGradient id="us-fill" x1="12" y1="12" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8B466"/>
+      <stop offset="1" stop-color="#EA7B30"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="46" height="46" rx="12" fill="#23262E" stroke="url(#us-stroke)" stroke-width="1.5"/>
+  <line x1="15" y1="15" x2="33" y2="15" stroke="#F2A14D" stroke-width="1.6" opacity="0.5"/>
+  <line x1="15" y1="15" x2="15" y2="33" stroke="#F2A14D" stroke-width="1.6" opacity="0.5"/>
+  <line x1="15" y1="33" x2="33" y2="33" stroke="#E8732B" stroke-width="1.6" opacity="0.5"/>
+  <line x1="33" y1="15" x2="33" y2="33" stroke="#E8732B" stroke-width="1.6" opacity="0.5"/>
+  <line x1="15" y1="15" x2="33" y2="33" stroke="url(#us-fill)" stroke-width="1.6"/>
+  <circle cx="15" cy="15" r="3.4" fill="url(#us-fill)"/>
+  <circle cx="33" cy="15" r="2.6" fill="#F8C68C"/>
+  <circle cx="15" cy="33" r="2.6" fill="#F5B878"/>
+  <circle cx="33" cy="33" r="3.4" fill="url(#us-fill)"/>
+</svg>
